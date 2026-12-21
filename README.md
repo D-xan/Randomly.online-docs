@@ -60,6 +60,7 @@ Each category has a hub page listing everything inside it.
 | Random generators | 25 | [all-random-generators](https://randomly.online/random-generator-tools/all-random-generators) | [Random generators](random-generator-tools-README.md) |
 | SEO | 20 | [all-seo-tools](https://randomly.online/seo-tools/all-seo-tools) | [SEO tools](seo-tools-README.md) |
 | Excel | 7 | [all-excel-tools](https://randomly.online/excel-tools/all-excel-tools) | [Excel tools](excel-tools-README.md) |
+| Productivity | ReMynd | [remyndai.com](https://remyndai.com) | macOS |
 
 Every category has a guide in the column on the right: all of its tools, grouped by the job they do, with a note on the awkward cases each set handles.
 
